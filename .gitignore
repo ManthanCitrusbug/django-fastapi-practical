@@ -1,0 +1,5 @@
+_env
+
+demo/staticfiles
+
+fastAPI-demo/.env
